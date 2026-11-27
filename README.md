@@ -1,2 +1,11 @@
-# developer.portfolio
-My Personal Developer Portfolio
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+</head>
+<body>
+    <h1>Welcome to My Portfolio</h1>
+    <p>Hi, I am Adarsh Shukla.</p>
+</body>
+</html>
